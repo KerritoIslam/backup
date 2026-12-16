@@ -1,0 +1,62 @@
+{
+  "project_info": {
+    "project_number": "31830899049",
+    "project_id": "mura-75a85",
+    "storage_bucket": "mura-75a85.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:31830899049:android:b864b18c2bf627dc5925f8",
+        "android_client_info": {
+          "package_name": "com.mura.fit"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "31830899049-2vlflaihvj9tsdf92021ea4t270m3gc4.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mura.fit",
+            "certificate_hash": "22cde51fb3df7ad67a2137e535cf64a9dedaf1af"
+          }
+        },
+        {
+          "client_id": "31830899049-d2sg70sl0kj5v074pobvplsj8ovag1gu.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.mura.fit",
+            "certificate_hash": "5471e9f4c8b8e719d4cbdc1d8d0d4aa123bbfaed"
+          }
+        },
+        {
+          "client_id": "31830899049-gc0a8rs3vrqsjjci83gelo5u6443nr15.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCyxVvtfi4UwKb6rbzq8VnqzXKKXhc_FUI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "31830899049-gc0a8rs3vrqsjjci83gelo5u6443nr15.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "31830899049-5q7osq7q2kcarlg1okl0f8t8ge4or3fc.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.mura.fit"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

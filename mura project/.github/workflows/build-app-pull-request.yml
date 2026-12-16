@@ -1,0 +1,84 @@
+name: Build and Release Flutter App On Pull Request
+on: pull_request
+permissions:
+  checks: write
+  contents: read
+  pull-requests: write
+
+# name: Build and Release Flutter App
+
+# on:
+#   push:
+#     tags:
+#       - 'v*'   # triggers only when you push a version tag like v1.0.0
+
+jobs:
+  build:
+    name: Build Flutter App
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      
+      # 🧰 Cache Flutter SDK
+      - name: Cache Flutter SDK
+        uses: actions/cache@v4
+        with:
+          path: ~/.flutter
+          key: flutter-${{ runner.os }}-${{ hashFiles('pubspec.yaml') }}
+          restore-keys: |
+            flutter-${{ runner.os }}-
+
+      - name: Setup Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.35.6' # specify your Flutter version
+          cache: true 
+
+      # ⚙️ Cache Gradle (for Android builds)
+      - name: Cache dependencies
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.pub-cache
+            ~/.gradle/caches
+            ~/.gradle/wrapper
+            /usr/local/lib/android/sdk/.android
+          key: ${{ runner.os }}-flutter-${{ hashFiles('pubspec.lock') }}
+          restore-keys: |
+            ${{ runner.os }}-flutter-
+
+      - name: setup key.properties
+        run: echo "${{ secrets.key_properties }}" | base64 --decode > android/key.properties
+      
+      - name: setup keystore
+        run: |
+          echo "${{ secrets.keystore_base64 }}" | base64 --decode > android/app/mura-debug-key.jks
+
+      - name: Free disk space
+        run: |
+          sudo rm -rf /usr/share/dotnet
+          sudo rm -rf /opt/ghc
+          sudo rm -rf /usr/local/lib/android/sdk/ndk
+          sudo rm -rf /opt/hostedtoolcache/CodeQL
+          sudo apt-get clean
+          df -h
+
+      - name: Flutter pub get
+        run: flutter pub get
+
+      - name: Build APK (Debug)
+        run: flutter build apk --debug
+     
+      # - name: Build APK (Profile)
+      #   run: flutter build apk --profile
+      # Optionally build AAB (for Play Store)
+      # - name: Build App Bundle
+      #   run: flutter build appbundle --release
+
+      - name: Upload build artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: flutter-apks
+          path: build/app/outputs/flutter-apk/app-debug.apk

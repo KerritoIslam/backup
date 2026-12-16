@@ -1,0 +1,79 @@
+
+name: my_flutter_starter
+description: "A lightweight Flutter starter project scaffolded from 3amerli architecture"
+publish_to: 'none'
+version: 0.0.1
+environment:
+  sdk: ">=2.17.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  flutter_bloc: ^8.1.2
+  equatable: ^2.0.5
+  flutter_dotenv: ^5.0.2
+  flutter_secure_storage: ^8.0.0
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.18.1
+  http: ^1.1.0
+  dio: ^5.4.0
+  
+  # Routing
+  go_router: ^14.0.0
+  
+  # Dependency Injection
+  get_it: ^7.6.0
+  injectable: ^2.3.2
+  
+  # JSON Serialization
+  json_annotation: ^4.9.0
+  freezed_annotation: ^2.4.1
+  
+  # Network & Connectivity
+  connectivity_plus: ^5.0.2
+  
+  # OAuth & Deep Linking
+  url_launcher: ^6.2.2
+  uni_links: ^0.5.1
+  flutter_web_auth_2: ^3.1.0
+  
+  # NFC
+  nfc_manager: ^3.5.0
+  
+  # Logging
+  logger: ^2.0.2
+  
+  # Analytics
+  firebase_core: ^2.24.2
+  firebase_analytics: ^10.8.0
+  firebase_crashlytics: ^3.4.9
+  
+  # Caching
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+  path_provider: ^2.1.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  lint: ^2.0.1
+  
+  # Code Generation
+  build_runner: ^2.4.7
+  json_serializable: ^6.7.1
+  freezed: ^2.4.6
+  injectable_generator: ^2.4.1
+  
+  # Testing
+  mockito: ^5.4.4
+  bloc_test: ^9.1.5
+
+flutter:
+  uses-material-design: true
+  generate: true  # Enable code generation for localizations
+  assets:
+    - .env
+    - assets/l10n/
+

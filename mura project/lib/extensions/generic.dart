@@ -1,0 +1,1 @@
+extension GenericExtension on Object {}

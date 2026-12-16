@@ -1,0 +1,86 @@
+import 'package:flutter/material.dart';
+import 'package:mura/extensions/border.dart';
+import 'package:mura/miscellaneous/constants/app_constants.dart';
+import 'package:mura/miscellaneous/constants/app_language.dart';
+import 'package:mura/miscellaneous/constants/colors.dart';
+import 'package:mura/miscellaneous/constants/dimensions.dart';
+import 'package:mura/objects/sesh_program.dart';
+import 'package:mura/widgets/sesh_dialog_content/functions/sesh_virtual_password_validator.dart';
+
+class SeshProgramVirtualPassword extends StatefulWidget {
+  const SeshProgramVirtualPassword({
+    super.key,
+    required this.sesh,
+    required this.onChangedSesh,
+    required this.formKey, 
+    required this.autovalidateMode,
+  });
+
+  final Sesh sesh;
+  final Function(Sesh) onChangedSesh;
+  final GlobalKey<FormState> formKey;
+  final AutovalidateMode autovalidateMode;
+
+  @override
+  State<SeshProgramVirtualPassword> createState() =>
+      _SeshProgramVirtualPasswordState();
+}
+
+class _SeshProgramVirtualPasswordState
+    extends State<SeshProgramVirtualPassword> {
+  bool _isValid = false;
+
+  @override
+  Widget build(BuildContext context) {
+    return Form(
+      autovalidateMode: widget.autovalidateMode,
+      key: widget.formKey,
+      child: SizedBox(
+        width: 180,
+        height: widget.autovalidateMode == AutovalidateMode.always && !_isValid ? 60 : 40,
+        child: TextFormField(
+          validator: (value) {
+            return virtualPasswordValidator(value);
+          },
+          obscureText: true,
+          onChanged: (value) {
+            widget.sesh.password = value;
+            widget.onChangedSesh(widget.sesh);
+            setState(() {
+              _isValid = value.length > 3;
+            });
+          },
+          decoration: InputDecoration(
+            contentPadding: EdgeInsets.only(
+                left: Dimensions.THIN_MARGIN, bottom: 9),
+            enabledBorder: OutlineInputBorder(
+              borderRadius: BorderRadiusExtension.thickBorderRadius,
+              borderSide: BorderSide(
+                color: AppColors.thickWhiteBorder,
+                width: AppConstants.thickWhiteBorderWidth,
+              ),
+            ),
+            focusedBorder: OutlineInputBorder(
+              borderRadius: BorderRadiusExtension.thickBorderRadius,
+              borderSide: BorderSide(
+                color: AppColors.thickWhiteBorder,
+                width: AppConstants.thickWhiteBorderWidth,
+              ),
+            ),
+            border: OutlineInputBorder(
+              borderRadius: BorderRadiusExtension.thickBorderRadius,
+              borderSide: BorderSide(
+                color: AppColors.thickWhiteBorder,
+                width: AppConstants.thickWhiteBorderWidth,
+              ),
+            ),
+            hintText: AppLanguage.pass,
+            hintStyle: TextStyle(color: AppColors.white),
+            prefixIcon: Icon(Icons.lock,
+                color: _isValid ? AppColors.white : AppColors.feintDark),
+          ),
+        ),
+      ),
+    );
+  }
+}

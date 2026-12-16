@@ -1,0 +1,9 @@
+{
+  "test_url": "https://sdktest.smileidentity.com/",
+  "test_lambda_url": "https://testapi.smileidentity.com/v1/",
+  "prod_url": "https://sdk.smileidentity.com/",
+  "prod_lambda_url": "https://api.smileidentity.com/v1/",
+  "auth_token": "YUDoixQ049//TDs6U82ho0Qpy99RbMqah15vZrUen+ERclPSrt80go9HzCK5GXNAacoZVFoDlmyaMNJ1ib0VUAx3Z3MS2rhqww2r3mJmakZUASNXiV4Vyt0oRBasgtrgu2YaIikTuxFa1BmH614qxCtbuSl8DJybEzoRgFLC/j0=",
+  "partner_id": "6525",
+  "version": "1.0.0"
+}

@@ -1,0 +1,10 @@
+{
+  "ignored_tokens": ["back"],
+  "replacements": {
+    "num2": "back"
+  },
+  "case_sensitive": false,
+  "whole_word_matching": true,
+  "enabled": true,
+  "rules": []
+}

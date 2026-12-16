@@ -1,0 +1,6 @@
+hello
+
+
+[stderr]
+[0m
+> build · beam-free

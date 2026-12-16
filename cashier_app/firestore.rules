@@ -1,0 +1,56 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Allow users to read and write their own user data
+    match /roles/{userId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+    
+    // Allow users to read and write their own worker earnings
+    match /workerEarnings/{userId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+    
+    // Enhanced invitations security - only sender and receiver can access
+    match /invitations/{invitationId} {
+      // Read: Only sender and receiver can read invitations
+      allow read: if request.auth != null && 
+        (request.auth.uid == resource.data.fromUserId || 
+         request.auth.uid == resource.data.toUserId);
+      
+      // Create: Only authenticated users can create invitations (for admins)
+      allow create: if request.auth != null && 
+        request.auth.uid == request.resource.data.fromUserId;
+      
+      // Update: Only receiver can accept/reject, sender can cancel
+      allow update: if request.auth != null && 
+        ((request.auth.uid == resource.data.toUserId && 
+          request.resource.data.status in ['accepted', 'rejected']) ||
+         (request.auth.uid == resource.data.fromUserId && 
+          request.resource.data.status == 'canceled'));
+      
+      // Delete: Only sender can delete their own invitations
+      allow delete: if request.auth != null && 
+        request.auth.uid == resource.data.fromUserId;
+    }
+    
+    // Enhanced worker-admin relationships security
+    match /workerAdminRelationships/{relationshipId} {
+      // Read and write: Only admin and worker can access their relationship
+      allow read, write: if request.auth != null && 
+        (request.auth.uid == resource.data.adminId || 
+         request.auth.uid == resource.data.workerId);
+    }
+    
+    // System collections for migrations and settings
+    match /system/{document} {
+      allow read, write: if request.auth != null;
+    }
+    
+    // Allow authenticated users to read other collections (for backward compatibility)
+    // You may want to add more specific rules for these collections
+    match /{document=**} {
+      allow read, write: if request.auth != null;
+    }
+  }
+} 

@@ -1,0 +1,228 @@
+name: mura
+description: Fitness App
+
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+# The following defines the version and build number for your application.
+# A version number is three numbers separated by dots, like 1.2.43
+# followed by an optional build number separated by a +.
+# Both the version and the builder number may be overridden in flutter
+# build by specifying --build-name and --build-number, respectively.
+# In Android, build-name is used as versionName while build-number used as versionCode.
+# Read more about Android versioning at https://developer.android.com/studio/publish/versioning
+# In iOS, build-name is used as CFBundleShortVersionString while build-number used as CFBundleVersion.
+# Read more about iOS versioning at
+# https://developer.apple.com/library/archive/documentation/General/Reference/InfoPlistKeyReference/Articles/CoreFoundationKeys.html
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.17.0 <4.0.0"
+
+# Dependencies specify other packages that your package needs in order to work.
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-versions`. Alternatively,
+# dependencies can be manually updated by changing the version numbers below to
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+dependencies:
+  flutter:
+    sdk: flutter
+
+
+  # The following adds the Cupertino Icons font to your application.
+  # Use with the CupertinoIcons class for iOS style icons.
+  cupertino_icons: ^1.0.8
+
+  firebase_core: ^3.15.2
+  firebase_auth: any
+  cloud_firestore: ^5.6.2
+  firebase_storage: any
+  firebase_messaging: any
+  cloud_functions: ^5.6.2
+  firebase_app_check: any
+  geoflutterfire3: ^1.0.1
+
+
+  lottie: ^3.3.2
+  image_picker: ^1.2.0
+  file_picker: ^10.3.3
+  wechat_assets_picker: ^9.8.0
+  wechat_camera_picker: ^4.4.0
+  flutter_image_compress: ^2.4.0
+
+  scoped_model: ^2.0.0
+  shared_preferences: ^2.5.3
+  shimmer: ^3.0.0
+  app_settings: ^6.1.1
+  bcrypt: ^1.1.3
+  email_validator: ^3.0.0
+  permission_handler: ^12.0.1
+  flutter_offline: ^5.0.0
+  visibility_detector: ^0.4.0+2
+
+  material_design_icons_flutter: ^7.0.7296
+  icon_decoration: ^2.1.0
+  flutter_inappwebview: ^6.1.5
+  google_maps_flutter: ^2.13.1
+  flutter_polyline_points: ^3.1.0
+  weather: ^3.2.1
+  geolocator: ^14.0.2
+
+  youtube_shorts: ^4.0.2
+  media_kit: ^1.2.0
+  device_info_plus: ^11.0.0
+  flutter_typeahead: ^5.2.0
+  country_codes: ^3.3.0
+  geocoding: ^4.0.0
+  last_pod_player: ^0.0.8
+  youtube_explode_dart: ^2.5.2
+  flutter_ringtone_player: ^4.0.0+4
+  awesome_notifications: ^0.10.1
+
+  agora_rtc_engine: ^6.5.3
+  pin_code_fields: ^8.0.1
+  perfect_volume_control: ^1.0.5
+  syncfusion_flutter_pdfviewer: ^31.1.21
+  record: ^6.1.1
+  audioplayers: ^6.5.1
+  scrollable_positioned_list: ^0.3.8
+  country_phone_validator: ^1.0.1
+  rubber: ^1.1.0
+
+  crypto: ^3.0.6
+  http: ^1.5.0
+  # intl: ^0.19.0
+  url_launcher: ^6.3.2
+  path_provider: ^2.1.5
+  video_player: ^2.10.0
+  collection: ^1.19.1
+  google_maps_flutter_android: ^2.18.2
+  google_maps_flutter_platform_interface: ^2.14.0
+  path: any
+  uuid: ^4.5.1
+  flutter_native_splash: ^2.4.6
+  google_mlkit_text_recognition: ^0.15.0
+
+  phone_numbers_parser: 9.0.3
+  countries_utils: ^1.0.1
+  country_currency_pickers: 3.0.0 
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  
+  intl_phone_number_input: 	
+    path: ./modified_packages/intl_phone_number_input-0.7.3+1
+
+  # The "flutter_lints" package below contains a set of recommended lints to
+  # encourage good coding practices. The lint set provided by the package is
+  # activated in the `analysis_options.yaml` file located at the root of your
+  # package. See that file for information about deactivating specific lint
+  # rules and activating additional ones.
+  flutter_lints: ^3.0.0
+
+flutter_native_splash:
+  image: assets/logos/splash_logo.png
+  background_image: assets/backgrounds/splash_plain.png
+  branding: assets/backgrounds/branding.png
+
+  android_12:
+    image: assets/logos/splash_logo.png
+    color: "#b1e4fc"
+    branding: assets/backgrounds/branding.png
+
+
+dependency_overrides:
+  # photo_manager: ^3.0.0-dev.2
+  # intl_phone_number_input: 	
+  #   path: ./modified_packages/intl_phone_number_input-0.7.3+1
+  # wechat_picker_library: 1.0.5
+# For information on the generic Dart part of this file, see the
+# following page: https://dart.dev/tools/pub/pubspec
+
+# The following section is specific to Flutter.
+flutter:
+
+  # The following line ensures that the Material Icons font is
+  # included with your application, so that you can use the icons in
+  # the material Icons class.
+  uses-material-design: true
+
+  # To add assets to your application, add an assets section, like this:
+  assets:
+    - assets/backgrounds/
+    - assets/logos/
+    - assets/icons/
+    - assets/sounds/
+
+  # An image asset can refer to one or more resolution-specific "variants", see
+  # https://flutter.dev/to/resolution-aware-images
+
+  # For details regarding adding assets from package dependencies, see
+  # https://flutter.dev/to/asset-from-package
+
+  # To add custom fonts to your application, add a fonts section here,
+  # in this "flutter" section. Each entry in this list should have a
+  # "family" key with the font family name, and a "fonts" key with a
+  # list giving the asset and other descriptors for the font. For
+  # example:
+  fonts:
+    - family: Nunito
+      fonts:
+        - asset: assets/fonts/Nunito/Nunito-Black.ttf
+        - asset: assets/fonts/Nunito/Nunito-BlackItalic.ttf
+        - asset: assets/fonts/Nunito/Nunito-Bold.ttf
+        - asset: assets/fonts/Nunito/Nunito-ExtraBold.ttf
+        - asset: assets/fonts/Nunito/Nunito-ExtraBoldItalic.ttf
+        - asset: assets/fonts/Nunito/Nunito-ExtraLight.ttf
+        - asset: assets/fonts/Nunito/Nunito-ExtraLightItalic.ttf
+        - asset: assets/fonts/Nunito/Nunito-Italic.ttf
+        - asset: assets/fonts/Nunito/Nunito-Light.ttf
+        - asset: assets/fonts/Nunito/Nunito-LightItalic.ttf
+        - asset: assets/fonts/Nunito/Nunito-Medium.ttf
+        - asset: assets/fonts/Nunito/Nunito-MediumItalic.ttf
+        - asset: assets/fonts/Nunito/Nunito-Regular.ttf
+        - asset: assets/fonts/Nunito/Nunito-SemiBold.ttf
+        - asset: assets/fonts/Nunito/Nunito-SemiBoldItalic.ttf
+    - family: Oswald
+      fonts:
+        - asset: assets/fonts/Oswald/Oswald-SemiBold.ttf
+        - asset: assets/fonts/Oswald/Oswald-Bold.ttf
+        - asset: assets/fonts/Oswald/Oswald-Regular.ttf
+        - asset: assets/fonts/Oswald/Oswald-Medium.ttf
+        - asset: assets/fonts/Oswald/Oswald-ExtraLight.ttf
+        - asset: assets/fonts/Oswald/Oswald-Light.ttf
+    - family: Montserrat
+      fonts:
+        - asset: assets/fonts/Montserrat/Montserrat-Black.ttf
+        - asset: assets/fonts/Montserrat/Montserrat-BlackItalic.ttf
+        - asset: assets/fonts/Montserrat/Montserrat-Bold.ttf
+        - asset: assets/fonts/Montserrat/Montserrat-BoldItalic.ttf
+        - asset: assets/fonts/Montserrat/Montserrat-ExtraBold.ttf
+        - asset: assets/fonts/Montserrat/Montserrat-ExtraBoldItalic.ttf
+        - asset: assets/fonts/Montserrat/Montserrat-ExtraLight.ttf
+        - asset: assets/fonts/Montserrat/Montserrat-ExtraLightItalic.ttf
+        - asset: assets/fonts/Montserrat/Montserrat-Italic.ttf
+        - asset: assets/fonts/Montserrat/Montserrat-Light.ttf
+        - asset: assets/fonts/Montserrat/Montserrat-LightItalic.ttf
+        - asset: assets/fonts/Montserrat/Montserrat-Medium.ttf
+        - asset: assets/fonts/Montserrat/Montserrat-MediumItalic.ttf
+        - asset: assets/fonts/Montserrat/Montserrat-Regular.ttf
+        - asset: assets/fonts/Montserrat/Montserrat-SemiBold.ttf
+        - asset: assets/fonts/Montserrat/Montserrat-SemiBoldItalic.ttf
+        - asset: assets/fonts/Montserrat/Montserrat-Thin.ttf
+        - asset: assets/fonts/Montserrat/Montserrat-ThinItalic.ttf
+    - family: Hammersmith_One
+      fonts:
+        - asset: assets/fonts/Hammersmith_One/HammersmithOne-Regular.ttf
+    - family: Roboto
+      fonts:
+        - asset: assets/fonts/Roboto/Roboto-Regular.ttf
+        - asset: assets/fonts/Roboto/Roboto-Light.ttf
+        - asset: assets/fonts/Roboto/Roboto-Bold.ttf
+          weight: 700
+  #
+  # For details regarding fonts from package dependencies,
+  # see https://flutter.dev/to/font-from-package

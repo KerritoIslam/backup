@@ -1,0 +1,280 @@
+{
+  "@@locale": "en",
+  
+  "appTitle": "My Flutter Starter",
+  "@appTitle": {
+    "description": "The title of the application"
+  },
+  
+  "login": "Login",
+  "@login": {
+    "description": "Login button and screen title"
+  },
+  
+  "logout": "Logout",
+  "@logout": {
+    "description": "Logout button text"
+  },
+  
+  "username": "Username",
+  "@username": {
+    "description": "Username label"
+  },
+  
+  "password": "Password",
+  "@password": {
+    "description": "Password label"
+  },
+  
+  "email": "Email",
+  "@email": {
+    "description": "Email label"
+  },
+  
+  "signIn": "Sign In",
+  "@signIn": {
+    "description": "Sign in button text"
+  },
+  
+  "register": "Register",
+  "@register": {
+    "description": "Register button text"
+  },
+  
+  "cancel": "Cancel",
+  "@cancel": {
+    "description": "Cancel button text"
+  },
+  
+  "save": "Save",
+  "@save": {
+    "description": "Save button text"
+  },
+  
+  "ok": "OK",
+  "@ok": {
+    "description": "OK button text"
+  },
+  
+  "error": "Error",
+  "@error": {
+    "description": "Error message prefix"
+  },
+  
+  "success": "Success",
+  "@success": {
+    "description": "Success message prefix"
+  },
+  
+  "welcomeBack": "Welcome Back!",
+  "@welcomeBack": {
+    "description": "Welcome message on login screen"
+  },
+  
+  "signInToContinue": "Sign in to continue",
+  "@signInToContinue": {
+    "description": "Subtitle on login screen"
+  },
+  
+  "enterUsername": "Enter your username",
+  "@enterUsername": {
+    "description": "Username field hint"
+  },
+  
+  "enterPassword": "Enter your password",
+  "@enterPassword": {
+    "description": "Password field hint"
+  },
+  
+  "dontHaveAccount": "Don't have an account? ",
+  "@dontHaveAccount": {
+    "description": "Text before register link"
+  },
+  
+  "or": "OR",
+  "@or": {
+    "description": "Divider text between login methods"
+  },
+  
+  "continueWithGoogle": "Continue with Google",
+  "@continueWithGoogle": {
+    "description": "Google OAuth button text"
+  },
+  
+  "continueWithGithub": "Continue with GitHub",
+  "@continueWithGithub": {
+    "description": "GitHub OAuth button text"
+  },
+  
+  "continueWithFacebook": "Continue with Facebook",
+  "@continueWithFacebook": {
+    "description": "Facebook OAuth button text"
+  },
+  
+  "completingOAuthSignIn": "Completing OAuth sign in...",
+  "@completingOAuthSignIn": {
+    "description": "OAuth loading message"
+  },
+  
+  "oauthFailed": "OAuth failed: {error}",
+  "@oauthFailed": {
+    "description": "OAuth error message",
+    "placeholders": {
+      "error": {
+        "type": "String",
+        "example": "Connection timeout"
+      }
+    }
+  },
+  
+  "createAccount": "Create Account",
+  "@createAccount": {
+    "description": "Registration screen title"
+  },
+  
+  "joinUs": "Join Us!",
+  "@joinUs": {
+    "description": "Registration welcome message"
+  },
+  
+  "createYourAccount": "Create your account to get started",
+  "@createYourAccount": {
+    "description": "Registration subtitle"
+  },
+  
+  "enterEmail": "Enter your email",
+  "@enterEmail": {
+    "description": "Email field hint"
+  },
+  
+  "confirmPassword": "Confirm Password",
+  "@confirmPassword": {
+    "description": "Confirm password label"
+  },
+  
+  "reEnterPassword": "Re-enter your password",
+  "@reEnterPassword": {
+    "description": "Confirm password field hint"
+  },
+  
+  "alreadyHaveAccount": "Already have an account? ",
+  "@alreadyHaveAccount": {
+    "description": "Text before login link"
+  },
+  
+  "accountCreatedSuccess": "Account created successfully! Please login.",
+  "@accountCreatedSuccess": {
+    "description": "Success message after registration"
+  },
+  
+  "home": "Home",
+  "@home": {
+    "description": "Home screen title"
+  },
+  
+  "welcome": "Welcome",
+  "@welcome": {
+    "description": "Welcome greeting"
+  },
+  
+  "welcomeUser": "Welcome, {username}!",
+  "@welcomeUser": {
+    "description": "Welcome message with username",
+    "placeholders": {
+      "username": {
+        "type": "String",
+        "example": "John"
+      }
+    }
+  },
+  
+  "exampleGraphQL": "Example GraphQL",
+  "@exampleGraphQL": {
+    "description": "GraphQL example screen title"
+  },
+  
+  "invalidCredentials": "Invalid credentials",
+  "@invalidCredentials": {
+    "description": "Login error message"
+  },
+  
+  "usernameRequired": "Username is required",
+  "@usernameRequired": {
+    "description": "Username validation error"
+  },
+  
+  "usernameTooShort": "Username must be at least 3 characters",
+  "@usernameTooShort": {
+    "description": "Username length validation"
+  },
+  
+  "emailRequired": "Email is required",
+  "@emailRequired": {
+    "description": "Email validation error"
+  },
+  
+  "emailInvalid": "Please enter a valid email",
+  "@emailInvalid": {
+    "description": "Email format validation"
+  },
+  
+  "passwordRequired": "Password is required",
+  "@passwordRequired": {
+    "description": "Password validation error"
+  },
+  
+  "passwordTooShort": "Password must be at least 6 characters",
+  "@passwordTooShort": {
+    "description": "Password length validation"
+  },
+  
+  "passwordsDoNotMatch": "Passwords do not match",
+  "@passwordsDoNotMatch": {
+    "description": "Confirm password validation"
+  },
+  
+  "pageNotFound": "Page not found",
+  "@pageNotFound": {
+    "description": "404 error message"
+  },
+  
+  "unknownError": "Unknown error",
+  "@unknownError": {
+    "description": "Generic error message"
+  },
+  
+  "goHome": "Go Home",
+  "@goHome": {
+    "description": "Button to return to home screen"
+  },
+  
+  "settings": "Settings",
+  "@settings": {
+    "description": "Settings screen title"
+  },
+  
+  "language": "Language",
+  "@language": {
+    "description": "Language setting label"
+  },
+  
+  "theme": "Theme",
+  "@theme": {
+    "description": "Theme setting label"
+  },
+  
+  "darkMode": "Dark Mode",
+  "@darkMode": {
+    "description": "Dark mode toggle"
+  },
+  
+  "lightMode": "Light Mode",
+  "@lightMode": {
+    "description": "Light mode option"
+  },
+  
+  "systemMode": "System",
+  "@systemMode": {
+    "description": "System theme option"
+  }
+}

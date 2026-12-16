@@ -1,0 +1,46 @@
+{
+  "ipc_host": "127.0.0.1",
+  "ipc_port": 47691,
+  "hotkeys": {
+    "start": "^!r",
+    "stop": "^!x",
+    "save": "^!s",
+    "submit": "^!Enter",
+    "clear": "^!c",
+    "pause": "^!p",
+    "resume": "^!q",
+    "wifi_off": "^!o",
+    "wifi_on": "^!i"
+  },
+  "session_mode": "separate",
+  "periodic_save_seconds": 30,
+  "clipboard_capture": true,
+  "deduplicate_paste": true,
+  "notifications_enabled": true,
+  "notify_on_launch": false,
+  "ignored_tokens": ["back"],
+  "replacements": {
+    "num2": "back"
+  },
+  "case_sensitive": false,
+  "whole_word_matching": true,
+  "opencode": {
+    "executable": "C:\\Users\\NITRO\\AppData\\Roaming\\npm\\node_modules\\@opencode\\cli\\bin\\opencode.exe",
+    "selected_model": "opencode/beam-free",
+    "timeout_seconds": 300,
+    "response_output_directory": "responses",
+    "append_responses": false
+  },
+  "sensitive_executables": [
+    "credentialui.exe",
+    "lockapp.exe",
+    "logonui.exe"
+  ],
+  "sensitive_window_terms": [
+    "password",
+    "credential",
+    "sign in",
+    "login"
+  ],
+  "automatic_startup": false
+}

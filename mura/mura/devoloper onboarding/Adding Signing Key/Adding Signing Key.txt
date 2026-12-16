@@ -1,0 +1,19 @@
+Download the mura debug signing key named "mura-debug-key.jks" from the Google Drive folder: "The App > Process & Details > Developer Onboarding"
+
+Place the key somewhere safe on the computer you will be using for development
+
+Create a file named "key.properties" in the android directory of source code i.e. "mura\android\key.properties"
+
+Be sure to prevent the created file from being checked into git
+
+Add the following lines of code in the file. Replace the value stored in storeFile with the path to the debug signing key you downloaded earlier
+
+This should enable to you generate signed debug android apps that are able to interact with our firebase services.
+
+storePassword= TeamMura!
+keyPassword = TeamMura!
+keyAlias=appName
+storeFile=C:\\Users\\USER_NAME\\Desktop\\mura-debug-key.jks
+
+
+
